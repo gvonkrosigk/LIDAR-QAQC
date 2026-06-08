@@ -1,0 +1,24 @@
+# CODEOWNERS
+
+# Default owners for all files
+* @usgs/lidar-qaqc-maintainers
+
+# Backend-specific
+/backend.py @usgs/lidar-qaqc-maintainers
+/db.py @usgs/lidar-qaqc-maintainers
+/requirements.txt @usgs/lidar-qaqc-maintainers
+/requirements-dev.txt @usgs/lidar-qaqc-maintainers
+/Dockerfile.backend @usgs/lidar-qaqc-maintainers
+/tests/ @usgs/lidar-qaqc-maintainers
+
+# Frontend-specific
+/frontend/ @usgs/lidar-qaqc-maintainers
+
+# Configuration and deployment
+/docker-compose.yml @usgs/lidar-qaqc-maintainers
+/DEPLOYMENT.md @usgs/lidar-qaqc-maintainers
+/SECURITY.md @usgs/lidar-qaqc-maintainers
+/.env.example @usgs/lidar-qaqc-maintainers
+
+# GitHub workflows and configuration
+/.github/ @usgs/lidar-qaqc-maintainers
